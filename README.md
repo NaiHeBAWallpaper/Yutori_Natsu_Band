@@ -1,3 +1,5 @@
+![Yutori Natsu (Band) wallpaper preview](assets/loading.jpg)
+
 # Yutori Natsu (Band)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
